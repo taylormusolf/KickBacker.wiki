@@ -19,7 +19,7 @@
 | `title`          | string    | not null, indexed, unique      |
 | `description`    | string    |                                |
 | `end_date`       | datetime  | not null                       |
-| `funding_goal`   | integer   | not null                       |
+| `funding_goal`   | float     | not null                       |
 | `creator_id`     | integer   | not null, indexed, foreign key |
 | `category_id`    | integer   | not null, indexed, foreign key |
 | `created_at`     | datetime  | not null                       |
@@ -50,9 +50,25 @@
 | `reward_id`  | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
-* index on `user_id`, unique: true
+* index on `user_id`
 * index on `project_id`
 * index on `reward_id`
 * `user_id` references `users`
 * `project_id` references `projects`
 * `reward_id` references `rewards`
+
+## `comments`
+| column name         | data type | details                        |
+|---------------------|-----------|--------------------------------|
+| `id`                | string    | not null, primary key          |
+| `body`              | text      | not null                       |
+| `user_id`           | integer   | not null, indexed, foreign key |
+| `project_id`        | integer   | not null, indexed, foreign key |
+| `parent_comment_id` | integer   | foreign key                    |
+| `created_at`        | datetime  | not null                       |
+| `updated_at`        | datetime  | not null                       |
+* index on `user_id`
+* index on `project_id`
+* `user_id` references `users`
+* `project_id` references `projects`
+* `parent_comment_id` references `comments`

@@ -1,1 +1,10 @@
 Welcome to the KickBacker wiki!
+
+# KickBacker Design Documents
+
+KickBacker link
+
+* [MVP List](https://github.com/taylormusolf/KickBacker/wiki/MVP-List)
+* [Schema](https://github.com/taylormusolf/KickBacker/wiki/Postgres-Database-Schema)
+
+

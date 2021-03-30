@@ -6,3 +6,21 @@ KickBacker, a Kickstarter clone, is a global crowdfunding platform that allows u
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating projects & likes)
+
+## 3. Projects (04/09/2021, 2 days)
+* Logged in users can create chirps
+* Users can view a list chirps
+* Logged in users can edit existing chirps
+
+## 4. Backing projects & rewards
+## 5. Search (04, 1 day)
+* Users can search for projects by name
+## 6. Categories / Discover feature
+## 7. Production README (04, 0.5 days)
+## Bonus: Likes
+* Logged in users can 'like' projects
+* The like count is displayed for each project
+## Bonus: Credit Card Payments
+* 
+
+

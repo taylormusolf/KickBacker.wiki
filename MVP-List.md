@@ -11,8 +11,9 @@ KickBacker, a Kickstarter clone, is a crowdfunding platform that allows content 
 * Logged in users can create projects
 * Users can view a list of all projects
 * Users can view individual projects
-* Logged in users can edit existing projects if they are the project's creator.
-* Logged in users can delete existing projects if they are project's creator.
+* Users can comment on projects
+* Logged in users can edit existing projects if they are the project's creator
+* Logged in users can delete existing projects if they are project's creator
 
 ## 4. Backing projects & rewards (04/12/2021, 2 days)
 * Logged in users can back other users' projects

@@ -35,26 +35,23 @@
 | column name   | data type | details                   |
 |---------------|-----------|---------------------------|
 | `id`          | integer   | not null, primary key     |
-| `title`       | string    | not null, indexed, unique |
-| `description` | string    |                           |
-| `created_at`  | datetime  | not null                  |
-| `updated_at`  | datetime  | not null                  |
-* index on `title`, unique: true
+| `name`        | string    | not null, indexed, unique |
+* index on `name`, unique: true
 
 ## `backings`
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| `id`         | integer   | not null, primary key          |
-| `amount`     | float     | not null                       |
-| `user_id`    | integer   | not null, indexed, foreign key |
-| `project_id` | integer   | not null, indexed, foreign key |
-| `reward_id`  | integer   | not null, indexed, foreign key |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
+| column name     | data type | details                        |
+|-----------------|-----------|--------------------------------|
+| `id`            | integer   | not null, primary key          |
+| `amount_pledged`| float     | not null                       |
+| `backer_id`     | integer   | not null, indexed, foreign key |
+| `project_id`    | integer   | not null, indexed, foreign key |
+| `reward_id`     | integer   | not null, indexed, foreign key |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
 * index on `user_id`
 * index on `project_id`
 * index on `reward_id`
-* `user_id` references `users`
+* `backer_id` references `users`
 * `project_id` references `projects`
 * `reward_id` references `rewards`
 
@@ -63,14 +60,14 @@
 |---------------------|-----------|--------------------------------|
 | `id`                | integer   | not null, primary key          |
 | `body`              | text      | not null                       |
-| `user_id`           | integer   | not null, indexed, foreign key |
+| `commenter_id`      | integer   | not null, indexed, foreign key |
 | `project_id`        | integer   | not null, indexed, foreign key |
 | `parent_comment_id` | integer   | foreign key                    |
 | `created_at`        | datetime  | not null                       |
 | `updated_at`        | datetime  | not null                       |
-* index on `user_id`
+* index on `commenter_id`
 * index on `project_id`
-* `user_id` references `users`
+* `commenter_id` references `users`
 * `project_id` references `projects`
 * `parent_comment_id` references `comments`
 
@@ -81,7 +78,7 @@
 | `title`       | string    | not null                       |
 | `description` | string    | not null                       |
 | `project_id`  | integer   | not null, indexed, foreign key |
-| `amount`      | float     | not null                       |
+| `cost`        | float     | not null                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 * index on `project_id`
@@ -95,6 +92,6 @@
 | `user_id`    | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
-* index on `[:project_id, :user_id]`
+* index on `[:project_id, :user_id], unique: true`
 * `user_id` references `users`
 * `project_id` references `projects`

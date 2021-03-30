@@ -8,7 +8,6 @@
 | `session_token`  | string    | not null, indexed, unique |
 | `created_at`     | datetime  | not null                  |
 | `updated_at`     | datetime  | not null                  |
-
 * index on `username`, unique: true
 * index on `email`, unique: true
 * index on `session_token`, unique: true
@@ -25,9 +24,35 @@
 | `category_id`    | integer   | not null, indexed, foreign key |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
-
 * index on `title`, unique: true
 * index on `creator_id`
 * index on `category_id`
 * `creator_id` references `users`
-* `category_id` references `category`
+* `category_id` references `categories`
+
+## `categories`
+| column name   | data type | details                   |
+|---------------|-----------|---------------------------|
+| `id`          | string    | not null, primary key     |
+| `title`       | string    | not null, indexed, unique |
+| `description` | string    |                           |
+| `created_at`  | datetime  | not null                  |
+| `updated_at`  | datetime  | not null                  |
+* index on `title`, unique: true
+
+## `backings`
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | string    | not null, primary key          |
+| `amount`     | float     | not null                       |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `project_id` | integer   | not null, indexed, foreign key |
+| `reward_id`  | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+* index on `user_id`, unique: true
+* index on `project_id`
+* index on `reward_id`
+* `user_id` references `users`
+* `project_id` references `projects`
+* `reward_id` references `rewards`

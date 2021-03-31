@@ -4,8 +4,8 @@
     users: {
       1: { 
         id: 1, 
-        username: 'tmusolf', 
-        email: 'tcmusolf@gmail.com'
+        username: 'demo-user', 
+        email: 'faker@gmail.com'
       },
       2: { 
         id: 2, 

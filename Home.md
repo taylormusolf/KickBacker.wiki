@@ -6,5 +6,6 @@ KickBacker link
 
 * [MVP List](https://github.com/taylormusolf/KickBacker/wiki/MVP-List)
 * [Schema](https://github.com/taylormusolf/KickBacker/wiki/Postgres-Database-Schema)
+* [Sample State](https://github.com/taylormusolf/KickBacker/wiki/Sample-State)
 
 

@@ -1,17 +1,17 @@
-* /
-  *  Splash
-* /login
-  * SessionForm
-* /signup
-  * SessionForm
-* /feed
-  * ProjectIndex
-  * ProjectIndexItem
-* /users/:userId
-  * ProfileComponent
-* /projects/new
-  * ProjectForm
-* /projects/:projectId
-  * ProjectShow
-* /projects/:projectId/edit
-  * ProjectForm
+* `/`
+  *  `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/feed`
+  * `ProjectIndex`
+  * `ProjectIndexItem`
+* `/users/:userId`
+  * `ProfileComponent`
+* `/projects/new`
+  * `ProjectForm`
+* `/projects/:projectId`
+  * `ProjectShow`
+* `/projects/:projectId/edit`
+  * `ProjectForm`

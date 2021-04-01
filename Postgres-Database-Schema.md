@@ -13,30 +13,32 @@
 * index on `session_token`, unique: true
 
 ## `projects`
-| column name      | data type | details                        |
-|------------------|-----------|--------------------------------|
-| `id`             | integer   | not null, primary key          |
-| `title`          | string    | not null, indexed, unique      |
-| `description`    | string    | not null                       |
-| `start_date`     | datetime  | not null                       |
-| `end_date`       | datetime  | not null                       |
-| `funding_goal`   | float     | not null                       |
-| `creator_id`     | integer   | not null, indexed, foreign key |
-| `category_id`    | integer   | not null, indexed, foreign key |
-| `created_at`     | datetime  | not null                       |
-| `updated_at`     | datetime  | not null                       |
+| column name          | data type | details                        |
+|----------------------|-----------|--------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `title`              | string    | not null, indexed, unique      |
+| `description`        | string    | not null                       |
+| `start_date`         | datetime  | not null                       |
+| `end_date`           | datetime  | not null                       |
+| `funding_goal`       | float     | not null                       |
+| `creator_id`         | integer   | not null, indexed, foreign key |
+| `project_category_id`| integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
 * index on `title`, unique: true
 * index on `creator_id`
-* index on `category_id`
+* index on `project_category_id`
 * `creator_id` references `users`
-* `category_id` references `categories`
+* `project_category_id` references `project_categories`
 
 ## `categories`
-| column name   | data type | details                   |
-|---------------|-----------|---------------------------|
-| `id`          | integer   | not null, primary key     |
-| `name`        | string    | not null, indexed, unique |
+| column name          | data type | details                        |
+|----------------------|-----------|--------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `name`               | string    | not null, indexed, unique      |
+| `project_category_id`| integer   | not null, indexed, foreign key |
 * index on `name`, unique: true
+* index on `project_category_id`
 
 ## `backings`
 | column name     | data type | details                        |
@@ -95,3 +97,16 @@
 * index on `[:project_id, :user_id], unique: true`
 * `user_id` references `users`
 * `project_id` references `projects`
+
+## `project_categories`
+| column name     | data type | details                        |
+|-----------------|-----------|--------------------------------|
+| `id`            | integer   | not null, primary key          |
+| `project_id`    | integer   | not null, indexed, foreign key |
+| `category_id`   | integer   | not null, indexed, foreign key |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
+* index on `project_id`
+* index on `reward_id`
+* `project_id` references `projects`
+* `category_id` references `categories`

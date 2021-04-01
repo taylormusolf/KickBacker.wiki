@@ -8,5 +8,6 @@ KickBacker link
 * [Schema](https://github.com/taylormusolf/KickBacker/wiki/Postgres-Database-Schema)
 * [Sample State](https://github.com/taylormusolf/KickBacker/wiki/Sample-State)
 * [Frontend Routes and Components](https://github.com/taylormusolf/KickBacker/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/taylormusolf/KickBacker/wiki/Backend-Routes)
 
 

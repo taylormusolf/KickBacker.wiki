@@ -4,7 +4,7 @@
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/feed`
+* `/projects`
   * `ProjectIndex`
   * `ProjectIndexItem`
 * `/users/:userId`
@@ -15,3 +15,5 @@
   * `ProjectShow`
 * `/projects/:projectId/edit`
   * `ProjectForm`
+* `/projects/categories/:name`
+  * `CategoryShow`

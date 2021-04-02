@@ -22,14 +22,11 @@
 | `end_date`           | datetime  | not null                       |
 | `funding_goal`       | float     | not null                       |
 | `creator_id`         | integer   | not null, indexed, foreign key |
-| `project_category_id`| integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 * index on `title`, unique: true
 * index on `creator_id`
-* index on `project_category_id`
 * `creator_id` references `users`
-* `project_category_id` references `project_categories`
 
 ## `categories`
 | column name          | data type | details                        |

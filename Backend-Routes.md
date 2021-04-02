@@ -12,6 +12,25 @@
 * `POST /api/projects` - creates a project
 * `PATCH /api/projects/:id` - edit a project
 * `DELETE /api/projects/:id` - remove a project
+###  `categories`
+* `GET /api/categories` - category search
+* `GET /api/categories/:id` - returns a category
+###  `backings`
+* `GET /api/backings/:id` - returns a backing
+* `POST /api/backings` - creates a backing
+###  `rewards`
+* `GET /api/rewards` - returns rewards for a project
+* `GET /api/rewards/:id` - returns a reward
+* `POST /api/rewards` - creates a reward
+* `PATCH /api/rewards/:id` - edit a reward
+* `DELETE /api/rewards/:id` - remove a reward
+###  `project_categories`
+* `GET /api/project_categories/:id` - returns a project's categories
+* `POST /api/project_categories` - creates a categories for a project
+###  `comments`
+* `POST /api/comments` - creates a comment
+* `PATCH /api/comments/:id` - edit a comment
+* `DELETE /api/comments/:id` - remove a comment
 ###  `likes`
 * `POST /api/likes` - like a project
 * `DELETE /api/likes/:id` - unlike a project

@@ -41,8 +41,7 @@
         startDate: 2021-06-01,
         endDate: 2021-06-30,
         fundingGoal: 10000,
-        creatorId: 3,
-        categoryId: 1
+        creatorId: 3
       },
       2: { 
         id: 1, 
@@ -51,8 +50,7 @@
         startDate: 2018-10-31,
         endDate: 2018-12-01,
         fundingGoal: 25000,
-        creatorId: 2,
-        categoryId: 2  
+        creatorId: 2 
       },
       3: { 
         id: 3, 
@@ -61,8 +59,7 @@
         startDate: 2021-04-30,
         endDate: 2021-05-01,
         fundingGoal: 5000,
-        creatorId: 4,
-        categoryId: 3
+        creatorId: 4
       }
     },
     categories: {
@@ -161,6 +158,22 @@
         id: 3, 
         projectId: 2, 
         userId: 1
+      },
+     project_catgories: {
+      1: { 
+        id: 1, 
+        projectId: 1, 
+        categoryId: 1
+      },
+      2: { 
+        id: 2, 
+        projectId: 2, 
+        categoryId: [1, 2]
+      },
+      3: { 
+        id: 3, 
+         projectId: 3, 
+        categoryId: 3
       }
     }
 

@@ -33,9 +33,7 @@
 |----------------------|-----------|--------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string    | not null, indexed, unique      |
-| `project_category_id`| integer   | not null, indexed, foreign key |
 * index on `name`, unique: true
-* index on `project_category_id`
 
 ## `backings`
 | column name     | data type | details                        |

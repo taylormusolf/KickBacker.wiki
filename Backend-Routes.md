@@ -26,7 +26,8 @@
 * `DELETE /api/rewards/:id` - remove a reward
 ###  `project_categories`
 * `GET /api/project_categories/:id` - returns a project's categories
-* `POST /api/project_categories` - creates a categories for a project
+* `POST /api/project_categories` - creates categories for a project
+* `DELETE /api/project_categories/:id` - remove categories for a project
 ###  `comments`
 * `POST /api/comments` - creates a comment
 * `PATCH /api/comments/:id` - edit a comment

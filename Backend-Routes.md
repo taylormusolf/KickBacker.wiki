@@ -18,6 +18,7 @@
 ###  `backings`
 * `GET /api/backings/:id` - returns a backing
 * `POST /api/backings` - creates a backing
+* `DELETE /api/backings/:id` - remove a backing
 ###  `rewards`
 * `GET /api/rewards` - returns rewards for a project
 * `GET /api/rewards/:id` - returns a reward

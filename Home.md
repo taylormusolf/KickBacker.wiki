@@ -2,7 +2,7 @@ Welcome to the KickBacker wiki!
 
 # KickBacker Design Documents
 
-KickBacker link
+[KickBacker live link](https://kickbacker.herokuapp.com/#/)
 
 * [MVP List](https://github.com/taylormusolf/KickBacker/wiki/MVP-List)
 * [Schema](https://github.com/taylormusolf/KickBacker/wiki/Postgres-Database-Schema)

@@ -18,6 +18,10 @@
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null, indexed, unique      |
 | `description`        | string    | not null                       |
+| `campaign`           | string    |                                |
+| `updates`            | string    |                                |
+| `faq`                | string    |                                |
+| `location`           | string    | not null                       |
 | `start_date`         | datetime  | not null                       |
 | `end_date`           | datetime  | not null                       |
 | `funding_goal`       | float     | not null                       |

@@ -5,32 +5,38 @@
       1: { 
         id: 1, 
         username: 'demo-user', 
-        email: 'faker@gmail.com'
+        email: 'faker@gmail.com',
+        bio: 'Just your basic user.'
       },
       2: { 
         id: 2, 
         username: 'jnox', 
-        email: 'jnox@gmail.com'
+        email: 'jnox@gmail.com',
+        bio: 'Bay Area based friendly, mild-mannered content creator'
       },
       3: { 
         id: 3, 
         username: 'abananadabanana', 
-        email: 'abananadabanana@gmail.com'
+        email: 'abananadabanana@gmail.com',
+        bio: 'Bay Area based cooking personality that loves baking!'
       },
       4: { 
         id: 4, 
         username: 'dmoyer', 
-        email: 'dmoyer@gmail.com'
+        email: 'dmoyer@gmail.com',
+        bio: 'Dean loves smart products.  Give Dean what he wants.'
       },
       5: { 
         id: 5, 
         username: 'twenty3x', 
-        email: 'jannasnyder@gmail.com'
+        email: 'jannasnyder@gmail.com',
+        bio: 'Hippity hop.'
       },
       6: { 
         id: 6, 
         username: 'dustyknuckle', 
-        email: 'dustyknuckle@gmail.com'
+        email: 'dustyknuckle@gmail.com',
+        bio: 'Mother of three that likes a deal.'
       }
     },
     projects: {

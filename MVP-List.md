@@ -19,9 +19,8 @@ KickBacker, a Kickstarter clone, is a crowdfunding platform that allows content 
 * Creators can include rewards for each backing tier on their project
 * Logged in users can choose a reward when backing another users' project
 
-## 5. Search & Comments (04/14/2021, 2 days)
+## 5. Search (04/14/2021, 2 days)
 * Users can search for projects by name through a text field
-* Users can comment on projects
 
 ## 6. Categories / Discover feature (04/15/2021, 1 day)
 * All projects are organized by category
@@ -30,9 +29,10 @@ KickBacker, a Kickstarter clone, is a crowdfunding platform that allows content 
 
 ## 7. Production README (04/16/21, 0.5 days)
 
-## 8. Bonus: Likes
+## 8. Bonus: Likes & Comments 
 * Logged in users can 'like' projects
 * The like count is displayed for each project
+* Users can comment on projects
 
 ## 9. Bonus: Credit card payments
 * When a user backs a project they can fulfill payment via credit card

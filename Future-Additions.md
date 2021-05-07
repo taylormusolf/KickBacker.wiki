@@ -1,0 +1,11 @@
+-Categories pages
+-Search field
+-Discover modal
+-Rewards form
+-Update form for projects cleaned up
+-Or multi-page project creation interface
+-Check on issue with AWS photos
+-Fix chevron arrows on splash page
+-Add additional Featured or recommended project carousals on splash page
+-Add project funded features
+-Console log info 

@@ -8,4 +8,5 @@
 8. Fix chevron arrows on splash page
 9. Add additional Featured or recommended project carousals on splash page
 10. Add project funded features
-11. Console log info 
+11. Console log info
+12. Readme clean up

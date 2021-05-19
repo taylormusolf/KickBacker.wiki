@@ -6,6 +6,7 @@ Immediate
 * Check on issue with AWS photos
 * Readme
 * Responsiveness CSS
+* At least 15 more seeds
 
 Future
 * Project funded features

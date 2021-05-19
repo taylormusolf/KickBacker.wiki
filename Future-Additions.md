@@ -16,3 +16,4 @@ Future
 * Search dropdown
 * Search filtering
 * Commas in $'s
+* Edit Rewards

@@ -1,5 +1,5 @@
 Immediate
-* Discover modal
+* Discover modal - fix scroll
 * Rewards form
 * Update form for projects cleaned up
 * At least 15 more seeds

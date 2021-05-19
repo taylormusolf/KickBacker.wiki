@@ -9,6 +9,7 @@ Immediate
 
 
 Future
+* highlight reward
 * Project funded features
 * Additional Featured projects on splash page
 * Multi-page project creation interface

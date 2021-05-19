@@ -1,12 +1,12 @@
 Immediate
-* Categories pages
 * Discover modal
 * Rewards form
 * Update form for projects cleaned up
-* Check on issue with AWS photos
-* Readme
-* Responsiveness CSS
 * At least 15 more seeds
+* Check on issue with AWS photos
+* Responsiveness CSS
+* Readme
+
 
 Future
 * Project funded features

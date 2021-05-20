@@ -1,5 +1,4 @@
 # Immediate
-* Discover modal - fix scroll
 * Update form for projects cleaned up
 * Responsiveness CSS
 * Readme

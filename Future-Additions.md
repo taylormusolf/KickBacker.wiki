@@ -17,3 +17,4 @@ Future
 * Search filtering
 * Commas in $'s
 * Edit Rewards
+* url messing that goes to blank page

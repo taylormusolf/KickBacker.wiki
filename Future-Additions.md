@@ -1,17 +1,17 @@
-Immediate
+# Immediate
 * Discover modal - fix scroll
 * Update form for projects cleaned up
 * Responsiveness CSS
 * Readme
 
 
-Future
-Cosmetic
+# Future
+## Cosmetic
 * Green Highlight reward on project show page
 * % green bar to have gray section for remaining %
 * Commas in $'s
 
-Feature
+## Feature
 * Protect route to reward editing
 * Project funded and ended features
 * Backer count on rewards for project show page

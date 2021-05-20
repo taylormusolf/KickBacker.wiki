@@ -9,7 +9,8 @@ Immediate
 
 Future
 * highlight reward
-* Project funded features
+* Project funded and ended features
+* Backer count on rewards
 * Additional Featured projects on splash page
 * Multi-page project creation interface
 * Search dropdown

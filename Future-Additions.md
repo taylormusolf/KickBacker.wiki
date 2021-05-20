@@ -16,4 +16,4 @@ Future
 * Search filtering
 * Commas in $'s
 * Edit Rewards
-* url messing that goes to blank page
+* url messing that goes to blank page for project show, search, category wildcards

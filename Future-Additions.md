@@ -8,6 +8,7 @@ Immediate
 
 Future
 * highlight reward
+* Protect reward editing
 * Project funded and ended features
 * Backer count on rewards
 * Additional Featured projects on splash page

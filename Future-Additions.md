@@ -1,8 +1,8 @@
 Immediate
 * Discover modal - fix scroll
 * Update form for projects cleaned up
-* Check on issue with AWS photos
 * Responsiveness CSS
+* Refresh modal issue
 * Readme
 
 

@@ -1,7 +1,6 @@
 Immediate
 * Discover modal - fix scroll
 * Update form for projects cleaned up
-* Refresh modal issue
 * Responsiveness CSS
 * Readme
 

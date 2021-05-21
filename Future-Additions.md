@@ -7,6 +7,7 @@
 * Green Highlight reward on project show page
 * % green bar to have gray section for remaining %
 * Commas in $'s
+* Clean up border lines
 
 ## Feature
 * Responsiveness CSS

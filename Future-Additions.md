@@ -1,6 +1,4 @@
 # Immediate
-* Readme
-
 
 # Future
 ## Cosmetic

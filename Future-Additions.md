@@ -1,5 +1,4 @@
 # Immediate
-* Responsiveness CSS
 * Readme
 
 
@@ -10,6 +9,7 @@
 * Commas in $'s
 
 ## Feature
+* Responsiveness CSS
 * Protect route to reward editing
 * Project funded and ended features
 * Backer count on rewards for project show page

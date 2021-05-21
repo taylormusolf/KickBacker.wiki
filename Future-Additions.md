@@ -1,5 +1,4 @@
 # Immediate
-* Update form for projects cleaned up
 * Responsiveness CSS
 * Readme
 

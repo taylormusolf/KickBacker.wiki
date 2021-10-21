@@ -18,3 +18,14 @@
 * Search filtering
 * Edit feature for Rewards
 * Fix URL messing that goes to blank page for project show, search, category wildcards
+
+
+## Comments:
+
+Need to add details on your foreign keys.
+Also a few suggestions for column names that you may need:
+In `items` you will probably need a `price.
+In `reviews you may need a `rating`.
+In `cart_items` you may need a `quantity` for each item.
+In `categories` you may need to rethink your foreign key of `item_id` as many `items` could have the same category.  I think using a `category_id` in `items` may be what you want.
+---
